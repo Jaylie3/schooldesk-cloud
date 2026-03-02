@@ -1,33 +1,19 @@
-# Schooldesk Cloud
-
+# schooldesk-cloud
 Zendesk for public-school IT support workflows.
 
-## Tech Stack
+## Email Notifications
 
-- [Next.js](https://nextjs.org) - React framework
-- [Shadcn UI](https://ui.shadcn.com/) - Component library
-- [Tailwind CSS](https://tailwindcss.com) - Styling
-- [TypeScript](https://www.typescriptlang.org/) - Type safety
+This project uses [Resend](https://resend.com) to send email notifications for status updates and other events.
 
-## Getting Started
+### Setup
+1. Install dependencies (already included):
+   ```bash
+   npm install resend
+   ```
+2. Add your Resend API key to your environment variables (e.g., `.env.local`):
+   ```env
+   RESEND_API_KEY=your_resend_api_key_here
+   ```
+3. Use the provided utility to send emails from your app logic.
 
-1. Install dependencies:
-
-```bash
-npm install
-```
-
-2. Start the development server:
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the application.
-
-## Project Structure
-
-- `src/app/page.tsx` - Main page
-- `src/app/layout.tsx` - Root layout
-- `src/components/ui/` - Shadcn UI components
-- `src/lib/utils.ts` - Utility functions
+---
